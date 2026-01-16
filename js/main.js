@@ -87,9 +87,10 @@ function handleFormSubmit(event) {
     submitBtn.disabled = true;
 
     // GOOGLE APPS SCRIPT URL
-    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzAYLYQmlZXmqeIBna-SLmCLc2aN-YwouRkOXcu8cNRSzQkqzZNxaHFKAllIR_L5WphdQ/exec';
+    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzvZv1cgr2VmEIwSEb1PUm4MecFgK7S4Lbv1r4cp_9Ra8NNbZ6F1zFcSE1K_n1dIzdf0w/exec';
 
-    const formData = { name, email, phone, message };
+    const date = new Date().toLocaleDateString('en-GB'); // Format: DD/MM/YYYY
+    const formData = { date, name, email, phone, message };
 
     // Send Data
     fetch(SCRIPT_URL, {
@@ -108,6 +109,7 @@ function handleFormSubmit(event) {
             } else {
                 alert("Message Sent! We will contact you shortly.");
             }
+
             form.reset();
         })
         .catch(error => {
@@ -119,6 +121,7 @@ function handleFormSubmit(event) {
             submitBtn.disabled = false;
         });
 }
+
 /* Country Codes Initialization */
 function initCountryCodes() {
     const select = document.querySelector('select[name="countryCode"]');
