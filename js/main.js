@@ -87,7 +87,7 @@ function handleFormSubmit(event) {
     submitBtn.disabled = true;
 
     // GOOGLE APPS SCRIPT URL
-    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwzinqM29EGKgOpVhf1fvhkulbs0o4IAiOiQAOi--WzTAXUDiqiH_IXsSFE3Kr6sgm0/exec';
+    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzAYLYQmlZXmqeIBna-SLmCLc2aN-YwouRkOXcu8cNRSzQkqzZNxaHFKAllIR_L5WphdQ/exec';
 
     const formData = { name, email, phone, message };
 
