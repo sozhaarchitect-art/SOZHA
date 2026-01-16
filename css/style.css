@@ -201,6 +201,31 @@ ul {
     color: #fff;
 }
 
+/* Hero Content Styles */
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-content h1 {
+    font-size: clamp(3rem, 8vw, 6rem);
+    margin-bottom: 1rem;
+    line-height: 1.1;
+}
+
+.hero-btns {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.hero-btns .btn {
+    min-width: 280px;
+    text-align: center;
+}
+
 /* Navbar (Glass) */
 header {
     position: fixed;
